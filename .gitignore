@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+rag_venv/
+venv/
+
+# Chroma / FAISS DB
+chroma_db/
+faiss_index/
+
+# PDF uploads (لو مش عايز PDF تترفع)
+*.pdf
